@@ -1,4 +1,4 @@
-![Open Gesture banner](banner.png)
+<img src="banner.png" width="100%" alt="Open Gesture: marble hand sculptures in different gestures in a sunlit gallery. Sense beyond verbal.">
 
 # Open Gesture Framework
 
